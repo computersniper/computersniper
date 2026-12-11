@@ -92,8 +92,8 @@
 <p align="center">
   <a href="https://computersniper.github.io/jc-tech-website/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./jc-tech/dusk.png" />
-      <img src="./jc-tech/dusk.svg" width="610" alt="JC Tech. Visit my virtual company." />
+      <source media="(prefers-reduced-motion: reduce)" srcset="./jc-tech/dawn-rest.png" />
+      <img src="./jc-tech/dawn-rest.svg" width="610" alt="JC Tech. Visit my virtual company." />
     </picture>
   </a>
 </p>
