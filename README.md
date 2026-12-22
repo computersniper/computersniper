@@ -55,7 +55,7 @@
 
 ## 🤖 AI Coding Heavy User
 
-<img src="./assets/ai-coding-deck.svg" alt="AI Coding Heavy User — Claude Code, Codex, DeepSeek, Cursor, Antigravity" width="100%" />
+<img src="./assets/ai-coding-deck.svg" alt="AI Coding Heavy User — Claude Code, Codex, DeepSeek, Cursor, Antigravity, Grok Bot" width="100%" />
 
 <img src="./assets/prism-divider.svg" alt="" width="100%" />
 
